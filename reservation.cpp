@@ -1,0 +1,1 @@
+// Empty for data-only struct; header defines it.

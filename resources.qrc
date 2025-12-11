@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/main.qml</file>
+        <file>qml/Login.qml</file>
+        <file>qml/MainView.qml</file>
+        <file>qml/AddReservationDialog.qml</file>
+        <file>assets/restaurant.db</file>
+    </qresource>
+</RCC>
